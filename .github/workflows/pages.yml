@@ -1,0 +1,40 @@
+﻿name: GitHub Pages
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Configure Pages
+        uses: actions/configure-pages@c75262b015390248430f9e565900e5c60c50b7b3
+      - name: Build site
+        run: |
+          mkdir -p _site
+          cp -r *.html assets css sitemap.xml robots.txt favicon.ico _site/ 2>/dev/null || true
+          cp -r index.html features.html architecture.html singleplayer.html multiplayer.html server-setup.html documentation.html downloads.html changelog.html security.html about.html 404.html sitemap.xml robots.txt _site/ 2>/dev/null || true
+          cp -r assets _site/ 2>/dev/null || true
+          ls -la _site/
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@56577c660d15990464590413c79e7f67d3b2c91c
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@57fd07c7b9526e5d2e150162964090342f3839b5

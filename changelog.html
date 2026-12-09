@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DEX Guard changelog — real release changes, semantic versioning, added/changed/fixed/security/compatibility/known issues." />
+  <meta name="theme-color" content="#0b0c0d" />
+  <link rel="canonical" href="https://dandusnehith.github.io/dex-guard-site/changelog.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <title>Changelog — DEX Guard</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="DEX Guard — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">DEX Guard</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+          <li><a href="multiplayer.html">Multiplayer</a></li>
+          <li><a href="server-setup.html">Server Setup</a></li>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html" class="active">Changelog</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="singleplayer.html">Singleplayer</a></li>
+        <li><a href="multiplayer.html">Multiplayer</a></li>
+        <li><a href="server-setup.html">Server Setup</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1>Changelog</h1>
+          <p>Real release changes. No completed features are invented.</p>
+        </div>
+
+        <div class="card">
+          <h2>[Unreleased]</h2>
+          <h3>Added</h3>
+          <ul>
+            <li>Initial project structure.</li>
+            <li>Five-executable architecture source layout.</li>
+            <li>Kernel driver source (session-scoped).</li>
+            <li>Game Adapter SDK stub.</li>
+            <li>CI/CD workflow definitions.</li>
+            <li>Public website source (dex-guard-site).</li>
+          </ul>
+          <h3>Known issues</h3>
+          <ul>
+            <li>Driver is not Microsoft-signed (PENDING_MICROSOFT_SIGNATURE).</li>
+            <li>No public production release available.</li>
+            <li>Windows build workflow requires WDK (not available on hosted runners).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>v0.1.0 — 2026-12-08</h2>
+          <h3>Added</h3>
+          <ul>
+            <li>Initial project scaffold.</li>
+            <li>README, LICENSE, SECURITY.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SUPPORT.md.</li>
+            <li>.github workflows (CI, Windows build, security, dependency review, release).</li>
+            <li>Public website skeleton.</li>
+          </ul>
+          <h3>Security</h3>
+          <ul>
+            <li>Initial secret-scan hygiene rules.</li>
+          </ul>
+          <h3>Compatibility</h3>
+          <ul>
+            <li>Windows 10 / Windows 11 (64-bit).</li>
+          </ul>
+          <h3>Known issues</h3>
+          <ul>
+            <li>Driver signing pending Microsoft signature.</li>
+            <li>No release artifacts published yet.</li>
+          </ul>
+        </div>
+
+        <div class="alert alert-info">
+          <p>Changes are recorded as they are implemented. No bug is claimed fixed without testing the fix.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DEX Guard
+        </div>
+        <div class="footer-brand-sub">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Security</h4>
+        <ul>
+          <li><a href="security.html">Responsible disclosure</a></li>
+          <li>security@ds-dex-dev.example</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

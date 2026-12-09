@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://dandusnehith.github.io/dex-guard-site/sitemap.xml

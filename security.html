@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DEX Guard security — responsible disclosure, security contact, vulnerability reporting, privacy policy, driver security philosophy." />
+  <meta name="theme-color" content="#0b0c0d" />
+  <link rel="canonical" href="https://dandusnehith.github.io/dex-guard-site/security.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <title>Security — DEX Guard</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="DEX Guard — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">DEX Guard</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+          <li><a href="multiplayer.html">Multiplayer</a></li>
+          <li><a href="server-setup.html">Server Setup</a></li>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="security.html" class="active">Security</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="singleplayer.html">Singleplayer</a></li>
+        <li><a href="multiplayer.html">Multiplayer</a></li>
+        <li><a href="server-setup.html">Server Setup</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1>Security</h1>
+          <p>Responsible disclosure, security contact, and driver security philosophy.</p>
+        </div>
+
+        <div class="card">
+          <h2>Responsible disclosure</h2>
+          <p><strong>Do not disclose security vulnerabilities publicly.</strong> This includes public issues, pull requests, discussions, or commits that describe an exploitable vulnerability.</p>
+          <p>Send a report to the security contact with a clear description, steps to reproduce, impact, and any mitigations.</p>
+        </div>
+
+        <div class="card">
+          <h2>Security contact</h2>
+          <p><strong>Email:</strong> security@ds-dex-dev.example</p>
+          <p><strong>Method:</strong> Encrypted email preferred. If you do not have PGP, send a plain-text email and we will arrange a secure channel.</p>
+        </div>
+
+        <div class="card">
+          <h2>Vulnerability reporting process</h2>
+          <ol>
+            <li>We acknowledge your report within 5 business days.</li>
+            <li>We investigate and provide a status update within 10 business days.</li>
+            <li>If validated, we work on a fix and coordinate disclosure timing with you.</li>
+            <li>You will be credited (if you wish) in the release notes and security advisory.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h2>Privacy policy</h2>
+          <p>DEX Guard does not collect personal data. Local session integrity data is processed on the local machine only. Multiplayer session authentication is handled between client and server; no telemetry is sent to DS_DEX_DEV Studios.</p>
+        </div>
+
+        <div class="card">
+          <h2>Driver security philosophy</h2>
+          <p>The DEX Guard kernel driver is session-scoped. It loads when a protected game session starts and unloads when the session ends. It does not monitor unrelated processes, persist across reboots, or transmit data to remote endpoints.</p>
+        </div>
+
+        <div class="card">
+          <h2>Update security overview</h2>
+          <p>Updates are distributed through DEXGuardUpdater.exe. Each update package is signature-verified before installation. Unsigned updates are rejected.</p>
+        </div>
+
+        <div class="alert alert-error">
+          <p><strong>No sensitive vulnerability details are published before they have been resolved.</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DEX Guard
+        </div>
+        <div class="footer-brand-sub">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Security</h4>
+        <ul>
+          <li>security@ds-dex-dev.example</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

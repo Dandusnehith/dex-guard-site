@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="description" content="DEX Guard — Windows anti-cheat platform for local game-session integrity, authenticated multiplayer sessions, and dedicated-server verification. By DS_DEX_DEV Studios." />
+  <meta name="author" content="Dandusnehith" />
+  <meta name="theme-color" content="#0b0c0d" />
+  <link rel="canonical" href="https://dandusnehith.github.io/dex-guard-site/" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="sitemap" href="/sitemap.xml" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <title>DEX Guard — Protecting Fair Play. Respecting the Player.</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dandusnehith.github.io/dex-guard-site/" />
+  <meta property="og:title" content="DEX Guard — Protecting Fair Play. Respecting the Player." />
+  <meta property="og:description" content="Windows anti-cheat platform for local game-session integrity, authenticated multiplayer sessions, and dedicated-server verification." />
+  <meta property="og:image" content="https://dandusnehith.github.io/dex-guard-site/assets/images/og-image.png" />
+  <meta property="og:site_name" content="DEX Guard" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DEX Guard — Protecting Fair Play. Respecting the Player." />
+  <meta name="twitter:description" content="Windows anti-cheat platform for local game-session integrity, authenticated multiplayer sessions, and dedicated-server verification." />
+  <meta name="twitter:image" content="https://dandusnehith.github.io/dex-guard-site/assets/images/og-image.png" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="DEX Guard — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">DEX Guard</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+          <li><a href="multiplayer.html">Multiplayer</a></li>
+          <li><a href="server-setup.html">Server Setup</a></li>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="singleplayer.html">Singleplayer</a></li>
+        <li><a href="multiplayer.html">Multiplayer</a></li>
+        <li><a href="server-setup.html">Server Setup</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="hero-kicker">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</span>
+        <h1>DEX Guard</h1>
+        <p>A Windows anti-cheat platform built around local game-session integrity, authenticated multiplayer sessions, and dedicated-server verification.</p>
+        <div class="hero-actions">
+          <a href="features.html" class="btn btn-primary">Explore Features</a>
+          <a href="documentation.html" class="btn btn-secondary">Read Documentation</a>
+          <a href="downloads.html" class="btn btn-outline">View Releases</a>
+          <a href="https://github.com/Dandusnehith/dex-guard" class="btn btn-secondary" target="_blank" rel="noopener">Visit GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Product overview</h2>
+          <p>DEX Guard protects game sessions on Windows. It consists of five connected executables and a session-scoped kernel driver that work together without compromising player privacy.</p>
+        </div>
+        <div class="card-grid">
+          <div class="card">
+            <h3>Local session integrity</h3>
+            <p>Monitors the protected game session locally. No telemetry is sent to DS_DEX_DEV Studios.</p>
+          </div>
+          <div class="card">
+            <h3>Authenticated multiplayer</h3>
+            <p>Dedicated-server verification with server identity and client pairing.</p>
+          </div>
+          <div class="card">
+            <h3>Session-scoped driver</h3>
+            <p>Kernel driver loads per game session and unloads when the session ends.</p>
+          </div>
+          <div class="card">
+            <h3>Administrator-controlled</h3>
+            <p>Any administrator can remove DEX Guard at any time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background-color: var(--color-bg-panel);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Five-executable architecture</h2>
+          <p>Five connected executables, each with a distinct trust boundary.</p>
+        </div>
+        <div class="card-grid">
+          <div class="card">
+            <h3>DEXGuard.exe</h3>
+            <p>Main desktop application — UI, configuration, protection status.</p>
+            <span class="status status-in-testing">In testing</span>
+          </div>
+          <div class="card">
+            <h3>DEXGuardServer.exe</h3>
+            <p>Dedicated server companion for multiplayer verification.</p>
+            <span class="status status-in-development">In development</span>
+          </div>
+          <div class="card">
+            <h3>DEXGuardClient.exe</h3>
+            <p>Game-session client agent — local integrity monitoring.</p>
+            <span class="status status-in-testing">In testing</span>
+          </div>
+          <div class="card">
+            <h3>DEXGuardService.exe</h3>
+            <p>Windows service — session lifecycle and driver orchestration.</p>
+            <span class="status status-in-development">In development</span>
+          </div>
+          <div class="card">
+            <h3>DEXGuardUpdater.exe</h3>
+            <p>Secure updater — signature-verified updates.</p>
+            <span class="status status-planned">Planned</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Singleplayer support</h2>
+          <p>Offline protection without a server companion.</p>
+        </div>
+        <div class="card">
+          <h3>DEXGuardServer.exe is not required</h3>
+          <p>For supported offline singleplayer, the client and driver operate locally. No dedicated server is needed.</p>
+          <p><strong>Driver status:</strong> <span class="status status-pending-signature">PENDING_MICROSOFT_SIGNATURE</span> — not production-ready.</p>
+          <p><strong>Compatibility:</strong> Not all games are supported. Compatibility is game-specific.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Security philosophy</h2>
+          <p>Why DEX Guard is designed this way.</p>
+        </div>
+        <div class="card-grid">
+          <div class="card">
+            <h3>Least privilege</h3>
+            <p>Each component runs with the minimum privileges it needs.</p>
+          </div>
+          <div class="card">
+            <h3>Transparent status</h3>
+            <p>Protection status is visible to the user at all times.</p>
+          </div>
+          <div class="card">
+            <h3>Administrator-controlled removal</h3>
+            <p>Any administrator can uninstall DEX Guard at any time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Development status</h2>
+          <p>Actual current product maturity.</p>
+        </div>
+        <table>
+          <thead>
+            <tr><th>Component</th><th>Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>DEXGuard.exe</td><td><span class="status status-in-testing">In testing</span></td></tr>
+            <tr><td>DEXGuardServer.exe</td><td><span class="status status-in-development">In development</span></td></tr>
+            <tr><td>DEXGuardClient.exe</td><td><span class="status status-in-testing">In testing</span></td></tr>
+            <tr><td>DEXGuardService.exe</td><td><span class="status status-in-development">In development</span></td></tr>
+            <tr><td>DEXGuardUpdater.exe</td><td><span class="status status-planned">Planned</span></td></tr>
+            <tr><td>DEXGuardDriver.sys</td><td><span class="status status-pending-signature">PENDING_MICROSOFT_SIGNATURE</span></td></tr>
+            <tr><td>Public release</td><td><span class="status status-planned">Not yet released</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DEX Guard
+        </div>
+        <div class="footer-brand-sub">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://github.com/Dandusnehith/dex-guard" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Security</h4>
+        <ul>
+          <li><a href="security.html">Responsible disclosure</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li>security@ds-dex-dev.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container" style="border-top: 1px solid var(--color-border); margin-top: var(--space-8); padding-top: var(--space-6); font-size: var(--text-xs); color: var(--color-text-muted); text-align: center;">
+      DEX Guard &bull; DS_DEX_DEV Studios &bull; Creator: Dandusnehith. No testimonials, certifications, or partnerships claimed.
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

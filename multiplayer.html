@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DEX Guard multiplayer support — dedicated-server companion, game adapter, client pairing, server identity, session authentication." />
+  <meta name="theme-color" content="#0b0c0d" />
+  <link rel="canonical" href="https://dandusnehith.github.io/dex-guard-site/multiplayer.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <title>Multiplayer — DEX Guard</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="DEX Guard — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">DEX Guard</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+          <li><a href="multiplayer.html" class="active">Multiplayer</a></li>
+          <li><a href="server-setup.html">Server Setup</a></li>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="singleplayer.html">Singleplayer</a></li>
+        <li><a href="multiplayer.html">Multiplayer</a></li>
+        <li><a href="server-setup.html">Server Setup</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1>Multiplayer protection</h1>
+          <p>Dedicated-server verification with server identity and client pairing.</p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Dedicated-server companion</h3>
+            <p>DEXGuardServer.exe runs on the dedicated game-server machine and verifies client sessions.</p>
+          </div>
+          <div class="card">
+            <h3>Game adapter</h3>
+            <p>The Game Adapter SDK integrates DEX Guard verification into your server platform.</p>
+          </div>
+          <div class="card">
+            <h3>Client pairing</h3>
+            <p>Clients pair with the dedicated server during session startup.</p>
+          </div>
+          <div class="card">
+            <h3>Server identity</h3>
+            <p>The server presents its identity; the client validates it before allowing the session to proceed.</p>
+          </div>
+          <div class="card">
+            <h3>Session authentication</h3>
+            <p>Sessions are authenticated between client and server components.</p>
+          </div>
+          <div class="card">
+            <h3>Server validation</h3>
+            <p>Server identity is validated before session protection is activated.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Required and advisory policies</h3>
+          <p>Required policies must be satisfied for a session to proceed. Advisory policies provide recommendations. Failure behavior is defined per policy.</p>
+        </div>
+
+        <div class="card alert alert-warning">
+          <h3>Failure behavior</h3>
+          <p>Pairing failure results in the session running in reduced-protection mode. The session is not blocked outright — the user is informed.</p>
+          <p><strong>Not all games are supported.</strong> Compatibility is game-specific.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DEX Guard
+        </div>
+        <div class="footer-brand-sub">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="server-setup.html">Server Setup</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Security</h4>
+        <ul>
+          <li><a href="security.html">Responsible disclosure</a></li>
+          <li>security@ds-dex-dev.example</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DEX Guard server setup — installation, configuration, adapter installation, server identity, network configuration." />
+  <meta name="theme-color" content="#0b0c0d" />
+  <link rel="canonical" href="https://dandusnehith.github.io/dex-guard-site/server-setup.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <title>Server Setup — DEX Guard</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="DEX Guard — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">DEX Guard</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+          <li><a href="multiplayer.html">Multiplayer</a></li>
+          <li><a href="server-setup.html" class="active">Server Setup</a></li>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="singleplayer.html">Singleplayer</a></li>
+        <li><a href="multiplayer.html">Multiplayer</a></li>
+        <li><a href="server-setup.html">Server Setup</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1>Server Setup</h1>
+          <p>Real setup documentation for the dedicated-server companion.</p>
+        </div>
+
+        <div class="card">
+          <h3>1. Installation</h3>
+          <p>Download the dedicated-server package and install DEXGuardServer.exe on the dedicated game-server machine.</p>
+        </div>
+
+        <div class="card">
+          <h3>2. Configuration</h3>
+          <p>Configure server identity, network access, and required/advisory policies for client pairing.</p>
+        </div>
+
+        <div class="card">
+          <h3>3. Adapter installation</h3>
+          <p>Install the Game Adapter SDK component for your server platform. See the Adapter SDK guide.</p>
+        </div>
+
+        <div class="card">
+          <h3>4. Server identity</h3>
+          <p>Enroll the server identity. The server presents its identity during client pairing.</p>
+        </div>
+
+        <div class="card">
+          <h3>5. Enrollment codes</h3>
+          <p>Use enrollment codes to register the server with DEX Guard verification.</p>
+        </div>
+
+        <div class="card">
+          <h3>6. Network configuration</h3>
+          <p>Configure firewall rules to allow client-server communication on the ports used by your game server. DEX Guard does not publish specific port requirements — these are determined by your game server.</p>
+        </div>
+
+        <div class="card">
+          <h3>7. Testing</h3>
+          <p>Run a test client-server pairing to verify authentication.</p>
+        </div>
+
+        <div class="card">
+          <h3>8. Logging</h3>
+          <p>DEX Guard logs are written to the local event log. Review logs for troubleshooting.</p>
+        </div>
+
+        <div class="card alert alert-warning">
+          <h3>Troubleshooting</h3>
+          <p>See the troubleshooting guide for common issues. Never invent supported games or game-specific plugin installation steps.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DEX Guard
+        </div>
+        <div class="footer-brand-sub">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="multiplayer.html">Multiplayer</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="documentation.html">Documentation</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Security</h4>
+        <ul>
+          <li><a href="security.html">Responsible disclosure</a></li>
+          <li>security@ds-dex-dev.example</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DEX Guard documentation — installation guide, player guide, server guide, adapter SDK guide, protocol overview, troubleshooting, security overview, driver documentation." />
+  <meta name="theme-color" content="#0b0c0d" />
+  <link rel="canonical" href="https://dandusnehith.github.io/dex-guard-site/documentation.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <title>Documentation — DEX Guard</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="DEX Guard — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">DEX Guard</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="architecture.html">Architecture</a></li>
+          <li><a href="singleplayer.html">Singleplayer</a></li>
+          <li><a href="multiplayer.html">Multiplayer</a></li>
+          <li><a href="server-setup.html">Server Setup</a></li>
+          <li><a href="documentation.html" class="active">Documentation</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="architecture.html">Architecture</a></li>
+        <li><a href="singleplayer.html">Singleplayer</a></li>
+        <li><a href="multiplayer.html">Multiplayer</a></li>
+        <li><a href="server-setup.html">Server Setup</a></li>
+        <li><a href="documentation.html">Documentation</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="changelog.html">Changelog</a></li>
+        <li><a href="security.html">Security</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h1>Documentation</h1>
+          <p>Clear and searchable documentation for DEX Guard.</p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Installation guide</h3>
+            <p>Player and server installation instructions.</p>
+            <a href="server-setup.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Player guide</h3>
+            <p>Using DEX Guard for offline singleplayer protection.</p>
+            <a href="singleplayer.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Server guide</h3>
+            <p>Dedicated-server setup and configuration.</p>
+            <a href="server-setup.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Adapter SDK guide</h3>
+            <p>Integrating DEX Guard verification into server platforms.</p>
+            <a href="architecture.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Protocol overview</h3>
+            <p>Session-scoped protocol messages between components.</p>
+            <a href="architecture.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Troubleshooting</h3>
+            <p>Common issues and resolutions.</p>
+            <a href="server-setup.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Security overview</h3>
+            <p>Security model, privacy, and responsible disclosure.</p>
+            <a href="security.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Driver documentation</h3>
+            <p>Session-scoped driver scope and signing status.</p>
+            <a href="architecture.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+          <div class="card">
+            <h3>Release instructions</h3>
+            <p>Versioning and release process.</p>
+            <a href="changelog.html" class="btn btn-outline" style="padding:var(--space-1) var(--space-3); font-size:var(--text-xs);">View</a>
+          </div>
+        </div>
+
+        <div class="alert alert-info">
+          <strong>Public documentation:</strong> reflects the actual implementation. Private engineering documentation stays in the private source repository. No sensitive vulnerability details or internal detection thresholds are published.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          DEX Guard
+        </div>
+        <div class="footer-brand-sub">DS_DEX_DEV Studios &bull; Creator: Dandusnehith</div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="https://github.com/Dandusnehith/dex-guard" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Security</h4>
+        <ul>
+          <li><a href="security.html">Responsible disclosure</a></li>
+          <li>security@ds-dex-dev.example</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
