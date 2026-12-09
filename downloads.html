@@ -67,11 +67,12 @@
 
         <div id="release-manifest">
           <div class="card">
-            <h2>DEX Guard v0.1.2</h2>
+            <h2>DEX Guard v0.1.3</h2>
             <p>The current release is published on GitHub with SHA-256 checksums (<code>SHA256SUMS.txt</code>), a release manifest (<code>MANIFEST.json</code>), and a CycloneDX SBOM (<code>sbom.cyclonedx.json</code>).</p>
-            <p><a href="https://github.com/Dandusnehith/dex-guard/releases/tag/v0.1.2" target="_blank" rel="noopener">Download DEX Guard v0.1.2 from GitHub Releases</a></p>
+            <p><a href="https://github.com/Dandusnehith/dex-guard/releases/tag/v0.1.3" target="_blank" rel="noopener">Download DEX Guard v0.1.3 from GitHub Releases</a></p>
             <p>Includes <code>DEXGuard-FULL-win-x64.zip</code> (all EXEs in one folder + <code>Driver</code> folder), the individual EXE zips, <code>GameAdapterSDK-win-x64.zip</code>, and <code>DEXGuardDriver-win-x64.zip</code>.</p>
-            <p><strong>Developer driver:</strong> the bundled <code>DEXGuardDriver.sys</code> is <strong>TEST-signed only</strong> (status <code>PENDING_MICROSOFT_SIGNATURE</code>). It loads only with test-signing mode enabled (<code>bcdedit /set testsigning on</code> + reboot) on developer test PCs — not production/player PCs. Opening <code>DEXGuard.exe</code> or <code>DEXGuardService.exe</code> from the FULL package as Administrator installs and starts it.</p>
+            <p><strong>New in v0.1.3 — non-driver anti-cheat hub:</strong> one pixel-themed main hub (<code>DEXGuard.exe</code>) with a custom pixel cursor and looping video background, <strong>100 user-mode anti-cheat features</strong>, attach that works only with a <strong>signed game-owner consent</strong> for that exact process, an <strong>AI Advisor</strong> powered by NVIDIA Nemotron (key in <code>API.config</code> next to the EXE — never share a real key), and native helpers (<code>DexGuardNative.dll</code> in C++/ASM, <code>DexGuardRustHelper.exe</code> in Rust) with managed fallbacks. No kernel driver is required.</p>
+            <p><strong>Developer driver (optional, legacy):</strong> the bundled <code>DEXGuardDriver.sys</code> is <strong>TEST-signed only</strong> (status <code>PENDING_MICROSOFT_SIGNATURE</code>). It loads only with test-signing mode enabled (<code>bcdedit /set testsigning on</code> + reboot) on developer test PCs — not production/player PCs.</p>
             <p>Framework-dependent builds: target PCs need the <strong>.NET 8 runtime (x64)</strong>.</p>
           </div>
         </div>
